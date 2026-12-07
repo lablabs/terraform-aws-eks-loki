@@ -11,8 +11,8 @@ locals {
     name = "loki"
 
     helm_chart_name    = "loki"
-    helm_chart_version = "6.25.1" # 3.3.2
-    helm_repo_url      = "https://grafana.github.io/helm-charts"
+    helm_chart_version = "21.5.0" # 3.7.10
+    helm_repo_url      = "https://grafana-community.github.io/helm-charts"
   }
 
   addon_irsa = {
